@@ -1,6 +1,6 @@
-# Husky Discord Bot by BilenDev
+# Husky Discord Bot
 
-> Husky Discord Bot by BilenDev is a 100% free Discord leveling bot that tracks voice and text XP, assigns level roles automatically, and shows a live leaderboard. A free MEE6 alternative.
+> Husky Discord Bot is a 100% free Discord leveling bot that tracks voice and text XP, assigns level roles automatically, and shows a live leaderboard. A free MEE6 alternative.
 
 Husky is a free Discord bot that gives XP for both text messages and time spent in voice channels (default: 10 XP/minute in voice, 15-25 XP per message, customizable via `/config-xp`).
 It includes a `/top` leaderboard command for on-demand rankings and `/leaderboard activate` to pin an auto-refreshing live leaderboard channel that updates every 5 minutes.
@@ -11,7 +11,7 @@ Built natively on Discord slash commands with 25 total commands (13 member comma
 
 ## Pages
 
-- [Home](https://bilendev.net/): Overview, features, rank card preview, XP rates, and summary for Husky Discord Bot by BilenDev.
+- [Home](https://bilendev.net/): Overview, features, rank card preview, XP rates, and summary for Husky Discord Bot.
 - [Commands & Documentation](https://bilendev.net/commands/): Complete reference for all 25 free Discord voice XP bot commands.
 - [FAQ](https://bilendev.net/#faq): Answers to common questions about pricing, voice XP rates, MEE6 alternative comparison, live leaderboards, anti-AFK protection, and setup.
 - [Terms of Service](https://bilendev.net/terms/): Service terms and acceptable use policy.
@@ -19,7 +19,7 @@ Built natively on Discord slash commands with 25 total commands (13 member comma
 
 ## Links
 
-- [Invite Husky to Discord](https://discord.com/oauth2/authorize?client_id=1531753467264241994&permissions=8&scope=bot%20applications.commands): Add Husky Discord Bot by BilenDev to your Discord server.
+- [Invite Husky to Discord](https://discord.com/oauth2/authorize?client_id=1531753467264241994&permissions=8&scope=bot%20applications.commands): Add Husky Discord Bot to your Discord server.
 - [Quick Invite Redirect](https://bilendev.net/invite/): Short invite redirect page.
 - [Discord Support Server](https://discord.gg/Y2tC6UpRnw): Get setup help, report issues, and suggest features.
 - [GitHub Repository](https://github.com/Unibilens/HuskyBot): Official HuskyBot repository on GitHub.
