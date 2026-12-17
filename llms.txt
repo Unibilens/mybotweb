@@ -1,47 +1,25 @@
-# Husky (HuskyBot)
+# Husky Discord Bot by BilenDev
 
-> A free, lightweight Discord activity and leveling bot that tracks text and voice XP, awards automatic level roles, and displays persistent server leaderboards.
+> Husky Discord Bot by BilenDev is a 100% free Discord leveling bot that tracks voice and text XP, assigns level roles automatically, and shows a live leaderboard. A free MEE6 alternative.
 
-Husky (also known as HuskyBot) is built for Discord server owners, admins, and communities who want reliable engagement tracking without hidden paywalls on core leveling features. It runs natively on Discord slash commands and is hosted alongside its open documentation at https://bilendev.net/.
-
-## Key Features
-
-- **Text & Voice XP Engine**: Tracks both text chat messages and active voice channel time in real time.
-- **Anti-Spam Protection**: Built-in 1-minute message cooldown, muted/deafened voice guard, and anti-spam rate limiting to prevent XP farming.
-- **Automated Role Rewards**: Automatically assigns Discord roles when members reach configured level milestones (e.g., Level 5, 10, 25, 50).
-- **Server Leaderboards**: Real-time rankings for top chat and voice contributors via `/leaderboard` and pinned live leaderboards.
-- **Channel Controls**: Supports 2x XP events and blacklisting specific channels (such as bot command, spam, or staff rooms) from XP tracking.
-- **Native Slash Commands**: 25 slash commands (13 general member commands and 12 server administrator commands) with autocomplete and mobile support.
-- **100% Free**: Core leveling features (XP tracking, level roles, leaderboards) are completely free to invite and use with no paywalls or hidden limits.
-
-## Featured Commands
-
-- `/rank`: Check your (or another member's) current level, total XP, voice time, and progress toward the next role milestone.
-- `/leaderboard`: View the top chat and voice contributors on the server.
-- `/bonus`: Grant bonus XP to a specific member or across an entire role (admin).
-- `/help`: Open Husky's interactive feature guide, command categories, and support links.
-
-For all 25 commands, parameters, permissions, and Discord output previews, see the full [Commands & Documentation](https://bilendev.net/commands/) page.
+Husky is a free Discord bot that gives XP for both text messages and time spent in voice channels (default: 10 XP/minute in voice, 15-25 XP per message, customizable via `/config-xp`).
+It includes a `/top` leaderboard command for on-demand rankings and `/leaderboard activate` to pin an auto-refreshing live leaderboard channel that updates every 5 minutes.
+Server admins can set up automatic level role rewards with `/config-role`, run double XP events, blacklist channels, and award bonus XP with `/bonus`.
+Built-in anti-AFK and anti-spam protection (muted/deafened voice guard, 1-minute message cooldown, and rate limiting) keeps progression fair.
+All core leveling features are free to use, with no paywalls on voice XP, text XP, level roles, or leaderboards.
+Built natively on Discord slash commands with 25 total commands (13 member commands and 12 administrator commands).
 
 ## Pages
 
-- [Home](https://bilendev.net/): Overview of Husky, features, rank card preview, slash commands summary, and FAQ.
-- [Commands & Documentation](https://bilendev.net/commands/): Complete reference for all 25 member and administrator slash commands.
-- [Features](https://bilendev.net/#features): Summary of XP tracking, role rewards, leaderboards, channel controls, and slash commands.
-- [FAQ](https://bilendev.net/#faq): Answers to common questions about pricing, level role setup, voice XP, anti-spam, and support.
-- [Invite Husky](https://bilendev.net/invite/): Quick redirect to add Husky to a Discord server.
+- [Home](https://bilendev.net/): Overview, features, rank card preview, XP rates, and summary for Husky Discord Bot by BilenDev.
+- [Commands & Documentation](https://bilendev.net/commands/): Complete reference for all 25 free Discord voice XP bot commands.
+- [FAQ](https://bilendev.net/#faq): Answers to common questions about pricing, voice XP rates, MEE6 alternative comparison, live leaderboards, anti-AFK protection, and setup.
+- [Terms of Service](https://bilendev.net/terms/): Service terms and acceptable use policy.
+- [Privacy Policy](https://bilendev.net/privacy/): Data handling, retention, and GDPR/Discord policy compliance.
 
-## Frequently Asked Questions (Summary)
+## Links
 
-- **Is Husky free?** Yes, 100% free to invite and use for XP tracking, level roles, and leaderboards with no paywalls or hidden limits.
-- **How do I set up level roles?** Invite Husky with the Manage Roles permission and place Husky's bot role above the reward roles in Discord Server Settings > Roles.
-- **Does Husky track voice channel XP?** Yes, both text messages and active participation in voice channels earn XP.
-- **How does Husky prevent spam and XP abuse?** Using a 1-minute message cooldown, muted/deafened voice protection, and anti-spam rate limiting.
-- **Where can I get support?** Join the official Discord support server at https://discord.gg/Y2tC6UpRnw.
-
-## Optional
-
-- [Privacy Policy](https://bilendev.net/privacy/): Details on what data Husky processes, protection practices, and GDPR/Discord policy compliance.
-- [Terms of Service](https://bilendev.net/terms/): Service terms, acceptable use policies, and disclaimers.
-- [GitHub Repository](https://github.com/Unibilens/HuskyBot): Official HuskyBot source repository on GitHub.
-- [Discord Support Server](https://discord.gg/Y2tC6UpRnw): Community support, setup help, bug reports, and feature suggestions.
+- [Invite Husky to Discord](https://discord.com/oauth2/authorize?client_id=1531753467264241994&permissions=8&scope=bot%20applications.commands): Add Husky Discord Bot by BilenDev to your Discord server.
+- [Quick Invite Redirect](https://bilendev.net/invite/): Short invite redirect page.
+- [Discord Support Server](https://discord.gg/Y2tC6UpRnw): Get setup help, report issues, and suggest features.
+- [GitHub Repository](https://github.com/Unibilens/HuskyBot): Official HuskyBot repository on GitHub.
